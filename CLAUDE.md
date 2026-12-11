@@ -88,4 +88,4 @@ When adding/removing pages, update navigation in all HTML files (both header nav
 
 ## Seasonal: holiday catering promo (added 2026-11-05)
 
-A `.holiday-promo` section (`id="holiday-catering"`) with Sal's flyer (`/images/holiday-catering-north-haven-ct.webp`) sits on index.html (after the Sunday special, links to /catering/) and catering.html (under the header, call + EZCater). Remove both sections after the holidays (early January); the CSS block at the end of styles.css can go too.
+A `.holiday-promo` section (`id="holiday-catering"`) with Sal's flyer (`/images/christmas-catering-north-haven-ct.webp` since 2026-12-11, the priced Christmas menu; before that `/images/holiday-catering-north-haven-ct.webp`) sits on index.html (after the Sunday special, links to /catering/) and catering.html (under the header, call + EZCater). Remove both sections after the holidays (early January); the CSS block at the end of styles.css can go too.
